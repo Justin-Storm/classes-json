@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    div.days {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+
+        btn {
+            padding: 10px 20px;
+            background-color: lightblue;
+            font-weight: bold;
+            font-family: 'Montserrat';
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    }
+
+    div.classes {
+        width: 100%;
+        font-family: 'Montserrat';
+        
+        div {
+            padding: 20px;
+            background-color: #fff;
+        }
+    }
+}

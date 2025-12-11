@@ -1,0 +1,61 @@
+{
+    "classes": [
+        {
+            "className": "Creative Foods",
+            "teacher": "Mrs. Arnold",
+            "roomNumber": "B103",
+            "period": 1,
+            "subjectArea": "Elective",
+            "color": "lightblue"
+        },
+        {
+            "className": "AP Computer Science A",
+            "teacher": "Ms. Hoagland",
+            "roomNumber": "B108",
+            "period": 2,
+            "subjectArea": "Math",
+            "color": "lightgreen"
+        },
+        {
+            "className": "Honors NJIT IS219 Advanced Website Development W",
+            "teacher": "Mrs. Herbert",
+            "roomNumber": "B114",
+            "period": 3,
+            "subjectArea": "Elective",
+            "color": "pink"
+        },
+        {
+            "className": "Honors Cybersecurity & Computer Programming",
+            "teacher": "Mr. Patterson",
+            "roomNumber": "D201",
+            "period": 4,
+            "subjectArea": "Elective",
+            "color": "yellow"
+        },
+        {
+            "className": "Physical Ed 12",
+            "teacher": "Mr. Withstandley",
+            "roomNumber": "GYM",
+            "period": 5,
+            "subjectArea": "Pyhisical Education",
+            "color": "yellow"
+        },
+        {
+            "className": "Graphic Design & Photography",
+            "teacher": "Mr. Jennings",
+            "roomNumber": "B106",
+            "period": 6,
+            "subjectArea": "Elective",
+            "color": "violet"
+        },
+        {
+            "className": "English 4",
+            "teacher": "Mrs. Rattien",
+            "roomNumber": "E103",
+            "period": 7,
+            "subjectArea": "English",
+            "color": "orange"
+        }
+    ]
+
+}
