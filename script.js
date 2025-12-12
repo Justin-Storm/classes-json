@@ -5,7 +5,7 @@ let block3 = {}
 let block4 = {}
 let block5 = {}
 
-fetch('/classes.json')
+fetch('./classes.json')
     .then(response => response.json())
     .then(data => {
         classes = data.classes
@@ -93,4 +93,5 @@ document.getElementById("day3").addEventListener('click', () => renderDay(3));
 document.getElementById("day4").addEventListener('click', () => renderDay(4));
 document.getElementById("day5").addEventListener('click', () => renderDay(5));
 document.getElementById("day6").addEventListener('click', () => renderDay(6));
+
 document.getElementById("day7").addEventListener('click', () => renderDay(7));
